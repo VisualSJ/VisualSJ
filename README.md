@@ -1,3 +1,21 @@
+<p align="center">
+  <a href="https://visualsj.github.io" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="Sijie Wang (@VisualSJ) — Game Engine & Editor Tooling Engineer" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://visualsj.github.io"><b>🌐 Interactive Site (visualsj.github.io)</b></a> ·
+  <a href="https://github.com/itharbors/harbors"><b>Harbors</b></a> ·
+  <a href="https://github.com/itharbors"><b>itharbors</b></a>
+</p>
+
+---
+
 ### Hi, I'm Sijie Wang (VisualSJ)
 
 Game engine & editor tooling engineer based in Xiamen, China.
